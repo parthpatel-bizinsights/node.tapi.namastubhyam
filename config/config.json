@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "admin",
+    "password": "Biz-insights@PM123#",
+    "database": "db_tapi_namstubhyam",
+    "host": "69.62.78.248",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "admin",
+    "password": "Biz-insights@PM123#",
+    "database": "db_tapi_namstubhyam",
+    "host": "69.62.78.248",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "admin",
+    "password": "Biz-insights@PM123#",
+    "database": "db_tapi_namstubhyam",
+    "host": "69.62.78.248",
+    "dialect": "mysql"
+  }
+}
