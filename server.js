@@ -35,6 +35,8 @@ app.use((err, req, res, next) => {
   });
 });
 
-app.listen(3030, () => {
-  console.log("app is Runnig In Port 3030");
+const PORT = process.env.PORT || 3030;
+
+app.listen(PORT, () => {
+  console.log(`app is Runnig In Port ${PORT}`);
 });
